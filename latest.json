@@ -1,17 +1,17 @@
 {
-  "version": "m1sd47",
-  "bin": "m1sd47/m1sd47.bin",
-  "bin_sha256": "6d3d167b3a1b1cf3302eab62218220d024030206f6690b4008a10edd7ef2be5e",
+  "version": "m1sd48",
+  "bin": "m1sd48/m1sd48.bin",
+  "bin_sha256": "253a4ae560fc1a32cdcd1f30e768921da5fef29d1715b90743a79d94e4ada666",
   "bin_size": 1047576,
-  "apps_zip": "m1sd47/m1sd47_sd_apps.zip",
+  "apps_zip": "m1sd48/m1sd48_sd_apps.zip",
   "apps_sha256": "26d797ea55aeefbc0bf7ff0bf3122ef2549cf526901a6d6ee9028a185aa9f4d5",
   "c6": "c6-flip/C6flip.bin",
   "c6_md5": "7D9FCF7A4ECFEA0A5AFDBE63AA7A3C96",
   "app": {
-    "build": 21,
-    "version": "v21",
+    "build": 22,
+    "version": "v22",
     "file": "app/FlipperM1.apk",
-    "sha256": "5e02db30e03a414ba4bbc0a4e9e85da2001898d6d9882894d51fc35f01dfc9ee",
-    "size": 50075642
+    "sha256": "9a50619998edb3f6d618c0fc6b510a189b58638ed686c65a97d0f18356e0dd23",
+    "size": 50075720
   }
 }
