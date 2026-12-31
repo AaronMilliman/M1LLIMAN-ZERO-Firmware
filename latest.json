@@ -1,9 +1,9 @@
 {
-  "version": "m1sd49",
-  "bin": "m1sd49/m1sd49.bin",
-  "bin_sha256": "5f0c1727cf4128127e7dc4f1c541891d3d014092aa6837c5b7e3121998291a8b",
+  "version": "m1sd50",
+  "bin": "m1sd50/m1sd50.bin",
+  "bin_sha256": "09f8205db3adc53f81defe6721f40f0a8bb3912f239b2165de6d7e161daa802a",
   "bin_size": 1047576,
-  "apps_zip": "m1sd49/m1sd49_sd_apps.zip",
+  "apps_zip": "m1sd50/m1sd50_sd_apps.zip",
   "apps_sha256": "26d797ea55aeefbc0bf7ff0bf3122ef2549cf526901a6d6ee9028a185aa9f4d5",
   "c6": "c6-flip/C6flip.bin",
   "c6_md5": "7D9FCF7A4ECFEA0A5AFDBE63AA7A3C96",
