@@ -8,10 +8,10 @@
   "c6": "c6-flip/C6flip.bin",
   "c6_md5": "7D9FCF7A4ECFEA0A5AFDBE63AA7A3C96",
   "app": {
-    "build": 30,
-    "version": "v30",
+    "build": 31,
+    "version": "v31",
     "file": "app/FlipperM1.apk",
-    "sha256": "4226053dede5e963711fbd104a645ab54d98a75d3e73ab8297f26e45f07b1fdb",
-    "size": 50076583
+    "sha256": "7063255eb32373be2baa0be849dfe3ca715603cdb48433058f5cd8cea6a2842a",
+    "size": 50490951
   }
 }
