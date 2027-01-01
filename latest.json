@@ -1,7 +1,7 @@
 {
   "version": "m1sd52",
   "bin": "m1sd52/m1sd52.bin",
-  "bin_sha256": "40ed88ca02719835760b48f96080ec60c778f472727b29051adbc31d05f741c7",
+  "bin_sha256": "40d9926b6d215bc11d404b3c093b1b2bbf7afa2806b7ba0825a891c42c8e5361",
   "bin_size": 1047576,
   "apps_zip": "m1sd52/m1sd52_sd_apps.zip",
   "apps_sha256": "26d797ea55aeefbc0bf7ff0bf3122ef2549cf526901a6d6ee9028a185aa9f4d5",
