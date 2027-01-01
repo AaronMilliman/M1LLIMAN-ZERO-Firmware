@@ -107,7 +107,7 @@ install it again the same way (step 3).
 All checksums are in [`latest.json`](latest.json). To check a download:
 
 ```sh
-sha256sum m1sd52/m1sd52.bin           # 7dd6459b0b6f4e8e84f66714939223f21e46796a586d5c17e943a68aeb94c7a5
+sha256sum m1sd52/m1sd52.bin           # 40d9926b6d215bc11d404b3c093b1b2bbf7afa2806b7ba0825a891c42c8e5361
 sha256sum m1sd52/m1sd52_sd_apps.zip   # 26d797ea55aeefbc0bf7ff0bf3122ef2549cf526901a6d6ee9028a185aa9f4d5
-md5sum    c6-flip/C6flip.bin          # 0f068ce7d6f6a9aec4b85421b7e54772 (same as C6flip.md5)
+md5sum    c6-flip/C6flip.bin          # 8633eeb8ef61ae6dba5c1f29dce84d5e (same as C6flip.md5)
 ```
